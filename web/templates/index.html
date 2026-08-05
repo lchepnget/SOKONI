@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kilimo Youth Western | Direct Produce Market</title>
+  <style>
+    :root {
+      --primary: #2e7d32;
+      --secondary: #f9a825;
+      --dark: #1b5e20;
+      --light: #f4f6f4;
+      --text: #333333;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      color: var(--text);
+      background-color: #ffffff;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #ffffff;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 1rem 2rem;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: var(--primary);
+    }
+
+    .logo span {
+      color: var(--secondary);
+    }
+
+    .hero {
+      background: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+      color: #ffffff;
+      padding: 5rem 2rem;
+      text-align: center;
+    }
+
+    .hero-content {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .hero h1 {
+      font-size: 2.3rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 1.15rem;
+      margin-bottom: 2rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--secondary);
+      color: #000;
+      padding: 0.8rem 1.8rem;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: #f57f17;
+    }
+
+    .section {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 3.5rem 2rem;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2rem;
+      color: var(--dark);
+      margin-bottom: 2rem;
+    }
+
+    .regions-banner {
+      background-color: #e8f5e9;
+      border-left: 5px solid var(--primary);
+      padding: 1.5rem;
+      border-radius: 4px;
+      margin-bottom: 3rem;
+      text-align: center;
+    }
+
+    .regions-banner h3 {
+      color: var(--dark);
+      margin-bottom: 0.5rem;
+    }
+
+    .county-tags {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+
+    .tag {
+      background: var(--primary);
+      color: white;
+      padding: 0.4rem 0.8rem;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .product-card {
+      background: var(--light);
+      border-radius: 8px;
+      padding: 1.5rem;
+      text-align: center;
+      border: 1px solid #e0e0e0;
+    }
+
+    .product-card h3 {
+      color: var(--primary);
+      margin-bottom: 0.5rem;
+    }
+
+    .contact-container {
+      background: var(--light);
+      border-radius: 8px;
+      padding: 2rem;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .form-group {
+      margin-bottom: 1rem;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: bold;
+    }
+
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%;
+      padding: 0.8rem;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    footer {
+      background: var(--dark);
+      color: #ffffff;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">Kilimo<span>Youth Western</span></div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Empowering Youth Agri-Entrepreneurs in Western Region</h1>
+      <p>Direct market links connecting young farmers across Kisumu, Kakamega, Vihiga, Homa Bay, Siaya, Busia, and Bungoma directly to produce buyers.</p>
+      <a href="#order" class="btn">Place an Order</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="regions-banner">
+      <h3>Serving Counties Across Western Kenya</h3>
+      <p>Connecting smallholder youth agricultural produce from local farms straight to markets in:</p>
+      <div class="county-tags">
+        <span class="tag">Kisumu</span>
+        <span class="tag">Kakamega</span>
+        <span class="tag">Vihiga</span>
+        <span class="tag">Homa Bay</span>
+        <span class="tag">Siaya</span>
+        <span class="tag">Busia</span>
+        <span class="tag">Bungoma</span>
+      </div>
+    </div>
+
+    <h2 class="section-title">Our Featured Produce</h2>
+    <div class="products-grid">
+      <div class="product-card">
+        <h3>Poultry</h3>
+        <p>Fresh eggs and kienyeji chickens directly from youth-managed poultry farms.</p>
+      </div>
+      <div class="product-card">
+        <h3>African Leafy Vegetables</h3>
+        <p>Nutritious local vegetables including Managu, Terere, Kunde, and Sagaa.</p>
+      </div>
+      <div class="product-card">
+        <h3>Groundnuts</h3>
+        <p>High-quality raw and processed groundnuts harvested in Western Kenya.</p>
+      </div>
+      <div class="product-card">
+        <h3>Soybeans</h3>
+        <p>Protein-rich soybeans suitable for human consumption and commercial feeds.</p>
+      </div>
+      <div class="product-card">
+        <h3>Tomatoes</h3>
+        <p>Fresh, farm-grade greenhouse and open-field tomatoes harvested daily.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="order">
+    <h2 class="section-title">Connect with Youth Farmers</h2>
+    <div class="contact-container">
+      <form onsubmit="event.preventDefault(); alert('Thank you for supporting Western Region youth farmers! We will reach out shortly.');">
+        <div class="form-group">
+          <label>Your Name / Business Name</label>
+          <input type="text" placeholder="e.g., Jane Doe" required>
+        </div>
+        <div class="form-group">
+          <label>Select Your County</label>
+          <select required>
+            <option value="">Select County...</option>
+            <option value="kisumu">Kisumu</option>
+            <option value="kakamega">Kakamega</option>
+            <option value="vihiga">Vihiga</option>
+            <option value="homabay">Homa Bay</option>
+            <option value="siaya">Siaya</option>
+            <option value="busia">Busia</option>
+            <option value="bungoma">Bungoma</option>
+            <option value="other">Outside Western Region</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Produce Category Needed</label>
+          <select required>
+            <option value="">Select produce...</option>
+            <option value="poultry">Poultry</option>
+            <option value="alvs">African Leafy Vegetables (ALVs)</option>
+            <option value="groundnuts">Groundnuts</option>
+            <option value="soybeans">Soybeans</option>
+            <option value="tomatoes">Tomatoes</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Phone Number / Email</label>
+          <input type="text" placeholder="0712345678 or name@example.com" required>
+        </div>
+        <button type="submit" class="btn" style="width: 100%;">Connect with Farmers</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Kilimo Youth Western Region. Connecting youth farmers to sustainable markets.</p>
+  </footer>
+
+</body>
+</html>
